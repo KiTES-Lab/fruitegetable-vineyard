@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fruitegetable VineYard – Orange Hill, St. Ann | Farmgate Produce & Affiliate Market</title>
+<meta name="description" content="Fresh vine-ripened fruits, vegetables & farmgate meat from Orange Hill, Brown's Town, St. Ann, Jamaica. Order via WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          'display': ['"Playfair Display"', 'Georgia', 'serif'],
+          'sans': ['Inter', 'system-ui', 'sans-serif'],
+        },
+        colors: {
+          cream: '#faf7f0',
+          'cream-2': '#f0e9da',
+          'cream-3': '#ebe3d2',
+          forest: '#1a3d2a',
+          vine: '#3a7d44',
+          gold: '#d4a84b',
+          'gold-dark': '#b88a2f',
+          'gold-soft': '#f6f0de',
+          ink: '#2b2a26'
+        }
+      }
+    }
+  }
+</script>
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjoiRnJ1aXRlZ2V0YWJsZSBWaW5lWWFyZCIsInNob3J0X25hbWUiOiJGcnVpdGVnZXRhYmxlIiwic3RhcnRfdXJsIjoiLyIsImRpc3BsYXkiOiJzdGFuZGFsb25lIiwiYmFja2dyb3VuZF9jb2xvciI6IiNmYWY3ZjAiLCJ0aGVtZV9jb2xvciI6IiMxYTNkMmEiLCJpY29ucyI6W3sic3JjIjoiZGF0YTppbWFnZS9zdmcreG1sOzxzdmcgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyB2aWV3Qm94PScwIDAgNTEyIDUxMic+PHJlY3Qgd2lkdGg9JzUxMicgaGVpZ2h0PSc1MTInIGZpbGw9JyMxYTNkMmEnLz48dGV4dCB4PSI1MCUiIHk9IjUwJSIgZG9taW5hbnQtYmFzZWxpbmU9ImNlbnRyYWwiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSdHZW9yZ2lhJyBmb250LXNpemU9IjcwIiBmaWxsPSIjZjRmMWU1Ij5GVjwvdGV4dD48L3N2Zz4iLCJzaXplcyI6IjUxMng1MTIiLCJ0eXBlIjoiaW1hZ2Uvc3ZnK3htbCJ9XX0=">
+<meta name="theme-color" content="#1a3d2a">
+<style>
+  html { scroll-behavior: smooth; }
+  body { 
+    font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; 
+    background: #faf7f0; 
+    color: #1a3d2a;
+    font-size: 18px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,h2,h3,.font-display { font-family: "Playfair Display", Georgia, serif; }
+  /* Large tap targets for sunlight / gloves */
+  button, .btn, [role="button"], a.btn, input[type="submit"], .tap-target {
+    min-height: 48px;
+    min-width: 48px;
+  }
+  .tap-lg { min-height: 56px; }
+  /* Screen-reader-friendly file inputs - NEVER display:none for Android */
+  .sr-file {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+  }
+  .photo-btn {
+    min-height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: #fff;
+    color: #1a3d2a;
+    border: 2px solid #1a3d2a;
+    border-radius: 9999px;
+    font-weight: 800;
+    font-size: 14.5px;
+    padding: 10px 14px;
+    box-shadow: 0 4px 14px rgba(26,61,42,.10);
+    cursor: pointer;
+    transition: transform .08s ease;
+    width: 100%;
+    user-select: none;
+  }
+  .photo-btn:active { transform: scale(.98); }
+  .photo-btn.secondary {
+    border-color: #b7c9bc;
+    color: #1a3d2a;
+    background: #f8f5ec;
+  }
+  .your-photo-badge {
+    background: #3a7d44;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 999px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.16);
+  }
+  .card-shadow { box-shadow: 0 10px 34px rgba(26,61,42,.077); }
+  .soft-shadow { box-shadow: 0 8px 28px rgba(26,61,42,.07); }
+  .no-scrollbar::-webkit-scrollbar { display:none }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  input, select, textarea { font-size: 18px !important; }
+  .chip {
+    min-height: 48px; padding: 10px 18px; border-radius: 9999px; font-weight: 800; font-size: 15px; border: 2px solid #d7cfbc; background: #fff; color: #1a3d2a; transition: .15s;
+  }
+  .chip.active, .chip:hover { border-color: #3a7d44; background: #e9f3ea; }
+  .product-img-wrap { background: #e8e0cf; }
+  .link-quiet { color: #345c44; text-decoration: underline; text-underline-offset: 3px; font-weight: 700; font-size: 13.5px; }
+  .pill {
+    background: #eaf3ea; color: #245332; font-weight: 800; font-size: 12px; padding: 4px 10px; border-radius: 999px;
+  }
+  /* Compressing spinner */
+  .spin { animation: spin .9s linear infinite; display:inline-block}
+  @keyframes spin { to { transform: rotate(360deg) } }
+  /* Mobile nav */
+  @media (max-width: 900px){
+    .nav-links { display:none }
+    .nav-links.open { display:flex; position:absolute; top:100%; left:0; right:0; background:#faf7f0; border-bottom:1px solid #e0d7c4; flex-direction:column; padding:14px 20px 18px; gap: 6px; z-index: 45;}
+  }
+</style>
+</head>
+<body class="bg-cream text-forest antialiased">
+
+<!-- Preload assets so JS can grab a resolved CDN URL ( does NOT work in JS) -->
+<img id="fv-logo-img" src="photo20138040445310206.jpeg" hidden alt="">
+<img id="fv-default-photo-img" src="fruitegetable_market_stand_4b72d501.jpg" hidden alt="">
+<img id="fv-reel-img" src="farm_reel_frame.jpg" hidden alt="">
+
+<!-- Top farmgate bar -->
+<div class="w-full bg-forest text-[#f2ead8] text-[13.5px] sm:text-[14.5px] font-semibold">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-center sm:justify-between gap-x-6 gap-y-1">
+    <span>Farmgate pickup – Orange Hill, Brown's Town, St. Ann</span>
+    <span class="flex items-center gap-4">
+      <a href="tel:+18763630400" class="hover:underline">1-876-363-0400</a>
+      <span class="opacity-60">•</span>
+      <a href="tel:+18764397187" class="hover:underline">1-876-439-7187</a>
+    </span>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="sticky top-0 z-40 bg-cream/95 backdrop-blur border-b border-[#e3d9c5]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-[74px] flex items-center justify-between gap-5 relative">
+    <a href="#top" class="flex items-center gap-3 min-w-0">
+      <img src="photo20138040445310206.jpeg" alt="Fruitegetable VineYard logo" class="w-12 h-12 rounded-full object-cover ring-2 ring-[#e2d7be] shadow-sm">
+      <div class="leading-tight">
+        <div class="font-display font-[800] text-[18px] sm:text-[21px] text-forest tracking-tight">Fruitegetable VineYard</div>
+        <div class="text-[11.5px] sm:text-[12.5px] font-[750] text-[#476650]">Orange Hill • St. Ann, Jamaica</div>
+      </div>
+    </a>
+    <nav class="nav-links items-center gap-7 text-[15.5px] font-[750] text-[#2b4a37]" id="mainNav">
+      <a href="#shop" class="hover:text-vine">Shop</a>
+      <a href="#prices" class="hover:text-vine">Prices</a>
+      <a href="#affiliate" class="hover:text-vine">Affiliate Store</a>
+      <a href="#gallery" class="hover:text-vine">Gallery</a>
+      <a href="#photo-manager" class="hover:text-vine">Photos</a>
+      <a href="#contact" class="hover:text-vine">Contact</a>
+      <a href="https://instagram.com/ras.0.ikatakyiii.nh" target="_blank" rel="noopener" class="text-[#8a7250] hover:text-forest text-[13.5px]">IG @ras.0.ikatakyiii.nh</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <button id="cartBtn" class="tap-target relative bg-forest text-[#f7f1de] rounded-full px-4 py-[11px] font-[800] text-[14.5px] shadow-sm">
+        Cart <span id="cartCount" class="ml-1 text-gold">0</span>
+      </button>
+      <button id="mobileNavBtn" class="tap-target lg:hidden border-2 border-[#d6cab0] rounded-xl px-3 py-2 font-[800] text-[14px]" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="top" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-16 pb-10 sm:pb-14">
+  <div class="grid lg:grid-cols-12 gap-10 items-center">
+    <div class="lg:col-span-7">
+      <div class="text-gold-dark font-[800] text-[13.5px] tracking-wider uppercase mb-3">Brown's Town P.O. • St. Ann</div>
+      <h1 class="font-display text-[46px] sm:text-[64px] md:text-[74px] leading-[0.95] tracking-[-0.015em] font-[800]">
+        Vine-ripened,<br>farmgate fresh.
+      </h1>
+      <p class="mt-5 text-[18px] sm:text-[20px] text-[#355646] max-w-xl leading-relaxed">
+        Fruits, vegetables & family-farm meats from Orange Hill. Pick up at the gate, or WhatsApp your order for market-day delivery in St. Ann.
+      </p>
+      <div class="mt-7 flex flex-wrap gap-3">
+        <a href="#shop" class="tap-target tap-lg bg-forest text-[#f7f1de] rounded-full px-7 font-[800] text-[17px] shadow flex items-center">Shop Produce &amp; Meat</a>
+        <a href="https://wa.me/18763630400?text=Hi%20Fruitegetable%20VineYard!%20I%27d%20like%20to%20order%20from%20Orange%20Hill." target="_blank" rel="noopener" class="tap-target tap-lg bg-white border-2 border-forest text-forest rounded-full px-7 font-[800] text-[17px] shadow-sm flex items-center">WhatsApp Order</a>
+      </div>
+      <div class="mt-5 text-[14.5px] text-[#4b6b56] font-[650]">
+        April 25, 2026 Produce • May 2026 Meat • Prices in JMD<br>
+        <span class="text-[#6a7a64]">1-876-363-0400 / 1-876-439-7187 • orda.com173@gmail.com</span>
+      </div>
+    <div class="lg:col-span-5">
+      <div class="relative rounded-[26px] overflow-hidden card-shadow bg-[#e6dcc7]">
+        <img src="farm_reel_frame.jpg" alt="Orange Hill farm" class="w-full h-[340px] sm:h-[410px] object-cover" id="heroReelImg">
+        <div class="absolute left-4 top-4 bg-white/95 rounded-full px-4 py-2 text-[13px] font-[800] text-forest shadow">Orange Hill, St. Ann</div>
+        <div class="absolute bottom-0 inset-x-0 p-5 bg-gradient-to-t from-[#1a3d2aee] to-transparent text-[#f3ead6]">
+          <div class="font-display text-[26px] font-[700]">Fruitegetable VineYard</div>
+          <div class="text-[13.5px] opacity-90">Farmgate • Market-day • Wholesale</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOP -->
+<section id="shop" class="bg-[#f3ecdb] border-y border-[#e2d6be]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <div class="flex flex-wrap items-end justify-between gap-4 mb-5">
+      <div>
+        <h2 class="font-display text-[40px] sm:text-[52px] leading-[1.05] font-[800]">Shop – Produce &amp; Meat</h2>
+        <p class="text-[#3d5c47] mt-2 text-[16.5px]">Add to cart, then WhatsApp your order. Farmgate pickup in Orange Hill.</p>
+      </div>
+      <div class="text-[13.5px] font-[750] text-[#54715f]">Prices JMD • April 25 / May 2026</div>
+    </div>
+
+    <!-- Android help -->
+    <div class="bg-[#fff9ea] border border-[#e5cf9a] rounded-[18px] px-4 sm:px-5 py-4 mb-5 text-[15px] leading-relaxed text-[#3b3120] soft-shadow">
+      <strong>Android?</strong> Tap <b>📷 Take Photo</b> to open your camera, <b>🖼️ Gallery</b> to pick from your phone. First time, allow camera permission. If nothing opens, tap ⋯ → <b>Open in Chrome</b>.
+    </div>
+
+    <div class="flex flex-wrap gap-2.5 mb-4" id="shopFilters">
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="produce">Produce (22)</button>
+      <button class="chip" data-filter="meat">Meat (9)</button>
+    </div>
+
+    <div class="mb-5">
+      <input id="shopSearch" type="search" placeholder="Search cabbage, yam, beef…" class="w-full sm:w-[420px] rounded-full border-2 border-[#d7ccb5] bg-white px-5 py-3 outline-none focus:border-vine font-[600]">
+    </div>
+
+    <div id="shopGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 sm:gap-6">
+      <!-- JS renders -->
+    </div>
+
+    <div class="mt-6 text-[13.5px] text-[#5a715f]">All 31 farm products support dual Android upload – Take Photo / Gallery – auto-compressed to ~1200px JPEG.</div>
+  </div>
+</section>
+
+<!-- MARKET PRICES -->
+<section id="prices" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+  <div class="flex flex-wrap items-end justify-between gap-3 mb-5">
+    <h2 class="font-display text-[40px] sm:text-[52px] font-[800]">Market Prices</h2>
+    <div class="flex items-center gap-2">
+      <input id="priceSearch" type="search" placeholder="Filter prices…" class="rounded-full border-2 border-[#d7ccb5] bg-white px-4 py-[11px] w-[220px] sm:w-[260px] font-[600] outline-none focus:border-vine">
+      <button id="sharePriceListBtn" class="tap-target bg-white border-2 border-forest text-forest rounded-full px-4 font-[800] text-[14px]">Share Price List</button>
+    </div>
+  </div>
+  <div class="grid md:grid-cols-2 gap-7">
+    <div class="bg-white rounded-[22px] card-shadow border border-[#e6dcca] overflow-hidden">
+      <div class="px-5 py-4 border-b border-[#eee4d0] flex items-center justify-between">
+        <div class="font-display text-[24px] font-[700]">Produce</div>
+        <div class="text-[12.5px] font-[800] text-[#5b725f] uppercase tracking-wide">April 25, 2026</div>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-[15.5px]" id="producePriceTable">
+          <thead class="bg-[#f8f3e6] text-[#4b5f52] text-[12.5px] uppercase tracking-wide">
+            <tr><th class="text-left px-4 py-2.5 font-[800]">Item</th><th class="text-right px-4 py-2.5 font-[800]">JMD</th></tr>
+          </thead>
+          <tbody class="divide-y divide-[#f0e6d0]"></tbody>
+        </table>
+      </div>
+    <div class="bg-white rounded-[22px] card-shadow border border-[#e6dcca] overflow-hidden">
+      <div class="px-5 py-4 border-b border-[#eee4d0] flex items-center justify-between">
+        <div class="font-display text-[24px] font-[700]">Meat &amp; Fish</div>
+        <div class="text-[12.5px] font-[800] text-[#5b725f] uppercase tracking-wide">May 2026</div>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-[15.5px]" id="meatPriceTable">
+          <thead class="bg-[#f8f3e6] text-[#4b5f52] text-[12.5px] uppercase tracking-wide">
+            <tr><th class="text-left px-4 py-2.5 font-[800]">Item</th><th class="text-right px-4 py-2.5 font-[800]">JMD</th></tr>
+          </thead>
+          <tbody class="divide-y divide-[#f0e6d0]"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <p class="mt-4 text-[13.5px] text-[#5a715f]">Prices are farmgate, St. Ann. Subject to harvest/season. Confirm via WhatsApp before pickup.</p>
+</section>
+
+<!-- AFFILIATE MARKET -->
+<section id="affiliate" class="bg-[#f2ead6] border-y border-[#e0d1b6]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+    <div class="max-w-3xl">
+      <div class="text-gold-dark font-[800] text-[12.5px] uppercase tracking-wider">Tools we use at Orange Hill</div>
+      <h2 class="font-display text-[40px] sm:text-[52px] leading-[1.06] font-[800] mt-1">Farm Essentials – Affiliate Market</h2>
+      <p class="text-[#3d5b47] mt-3 text-[17.5px] leading-relaxed">Real gear from our farmgate in St. Ann – scales for market day, crates for transport, Dutch pots for Sunday cook-up. Buy what we actually use.</p>
+    </div>
+
+    <!-- Disclosure -->
+    <div class="mt-6 bg-[#f9f0cc] border border-[#e5c97a] rounded-[18px] px-5 py-4 text-[14.5px] leading-relaxed text-[#3b2f1a] soft-shadow">
+      <strong>Disclosure:</strong> Fruitegetable VineYard may earn a small commission from qualifying purchases at no extra cost to you. Thank you for supporting Orange Hill farming. – FTC / Fair Trading compliant
+    </div>
+
+    <!-- Affiliate Tag Manager -->
+    <div class="mt-6 bg-white rounded-[20px] card-shadow border border-[#e6dcca] p-5 sm:p-6">
+      <div class="flex flex-wrap items-end gap-3">
+        <div class="flex-1 min-w-[240px]">
+          <label class="block text-[12.5px] font-[800] text-[#4d6956] uppercase tracking-wide mb-1">Your Amazon Associates Tag</label>
+          <input id="affTagInput" type="text" placeholder="fruitegetable-20" class="w-full rounded-xl border-2 border-[#d7ccb5] px-4 py-3 font-[700] outline-none focus:border-vine bg-[#fdfbf5]">
+          <div class="text-[12.5px] text-[#5b7263] mt-1.5">Paste your Amazon / partner tag, we append it automatically. Edit individual links below.</div>
+        </div>
+        <button id="affTagSaveBtn" class="tap-target bg-forest text-[#f7f1de] rounded-full px-5 font-[800]">Save Tag &amp; Apply to All Links</button>
+      </div>
+      <div id="affTagStatus" class="text-[13px] font-[700] text-vine mt-2 hidden">✓ Tag saved</div>
+    </div>
+
+    <!-- Affiliate category filters -->
+    <div class="flex flex-wrap gap-2.5 mt-6 mb-4" id="affFilters">
+      <button class="chip active" data-aff="all">All</button>
+      <button class="chip" data-aff="Farm Tools">Farm Tools</button>
+      <button class="chip" data-aff="Kitchen & Preservation">Kitchen & Preservation</button>
+      <button class="chip" data-aff="Seeds & Growing">Seeds & Growing</button>
+    </div>
+
+    <!-- Affiliate grid -->
+    <div id="affiliateGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 sm:gap-6">
+      <!-- JS -->
+    </div>
+
+    <p class="mt-5 text-[13.5px] text-[#5a715f]">All 12 affiliate products accept your own Android photos – Take Photo / Gallery. Links open in a new tab.</p>
+  </div>
+</section>
+
+<!-- PHOTO MANAGER -->
+<section id="photo-manager" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+  <div class="flex flex-wrap items-end justify-between gap-3 mb-4">
+    <div>
+      <h2 class="font-display text-[40px] sm:text-[52px] font-[800]">Photo Manager</h2>
+      <p class="text-[#3d5b47] mt-1">Android upload – dual buttons everywhere. Compressed locally, saved to this phone.</p>
+    </2div>
+    <div class="text-right">
+      <div class="text-[15px] font-[800]"><span id="photoCounter">0 / 49</span> photos uploaded</div>
+      <div class="text-[13px] text-[#587462]" id="storageMeter">~0.0 MB used</div>
+    </div>
+  </div>
+
+  <!-- Android help -->
+  <div class="bg-[#fff9ea] border border-[#e5cf9a] rounded-[18px] px-4 sm:px-5 py-4 mb-5 text-[15px] leading-relaxed text-[#3b3120] soft-shadow">
+    <strong>Android?</strong> Tap <b>📷 Take Photo</b> for camera, <b>🖼️ Gallery</b> to pick from phone. First time allow camera permission. If nothing opens, ⋯ → <b>Open in Chrome</b>.
+  </div>
+
+  <div class="flex flex-wrap gap-2.5 mb-5">
+    <label class="tap-target bg-forest text-[#f7f1de] rounded-full px-5 font-[800] text-[15px] cursor-pointer flex items-center relative overflow-hidden">
+      Upload Multiple from Gallery
+      <input id="bulkUploadInput" type="file" accept="image/*" multiple class="sr-file">
+    </label>
+    <button id="exportPhotosBtn" class="tap-target bg-white border-2 border-forest text-forest rounded-full px-5 font-[800] text-[15px]">Export Photos</button>
+    <label class="tap-target bg-white border-2 border-forest text-forest rounded-full px-5 font-[800] text-[15px] cursor-pointer flex items-center relative overflow-hidden">
+      Import Photos
+      <input id="importPhotosInput" type="file" accept="application/json" class="sr-file">
+    </label>
+    <button id="resetAllPhotosBtn" class="tap-target bg-white border-2 border-[#c9a27a] text-[#7a3b1d] rounded-full px-5 font-[800] text-[15px]">Reset All</button>
+  </div>
+  <div id="bulkStatus" class="text-[14px] font-[700] text-vine mb-4 hidden"></div>
+
+  <div class="space-y-10">
+    <div>
+      <h3 class="font-display text-[26px] font-[700] mb-3">Produce &amp; Meat – 31 slots</h3>
+      <div id="pmFarmGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4"></div>
+    </div>
+    <div>
+      <h3 class="font-display text-[26px] font-[700] mb-3">Gallery – 6 slots</h3>
+      <div id="pmGalleryGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4"></div>
+    </div>
+    <div>
+      <h3 class="font-display text-[26px] font-[700] mb-3">Affiliate Products – 12 slots</h3>
+      <div id="pmAffGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4"></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="bg-[#f1e9d8] border-y border-[#e0d1b6]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+    <div class="flex items-end justify-between flex-wrap gap-3 mb-5">
+      <h2 class="font-display text-[40px] sm:text-[52px] font-[800]">Farm Gallery</h2>
+      <div class="text-[13.5px] text-[#54715f] font-[700]">Tap a tile to update – Take Photo / Gallery</div>
+    </div>
+    <div id="galleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <!-- JS -->
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / ABOUT -->
+<section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+  <div class="grid lg:grid-cols-12 gap-10">
+    <div class="lg:col-span-7">
+      <h2 class="font-display text-[40px] sm:text-[52px] font-[800]">Visit Orange Hill</h2>
+      <p class="text-[#355646] mt-3 text-[17.5px] max-w-xl leading-relaxed">Family farm in the hills above Brown's Town. Vine-ripened produce, fresh-cut meat, market-day delivery across St. Ann. Wholesale welcome.</p>
+      <div class="mt-6 space-y-2 text-[16.5px] font-[650] text-[#2c4634]">
+        <div><strong>Fruitegetable VineYard</strong></div>
+        <div>Orange Hill, Brown's Town P.O., St. Ann, Jamaica</div>
+        <div>Phone: <a class="underline" href="tel:+18763630400">1-876-363-0400</a> / <a class="underline" href="tel:+18764397187">1-876-439-7187</a></div>
+        <div>Email: <a class="underline" href="mailto:orda.com173@gmail.com">orda.com173@gmail.com</a></div>
+        <div>Instagram: <a class="underline text-[#93612c]" href="https://instagram.com/ras.0.ikatakyiii.nh" target="_blank" rel="noopener">@ras.0.ikatakyiii.nh</a></div>
+      </div>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="https://wa.me/18763630400?text=Hi%20Fruitegetable%20VineYard%2C%20I%27d%20like%20to%20order." target="_blank" rel="noopener" class="tap-target bg-[#25D366] text-[#0e3a1d] rounded-full px-6 font-[900] shadow">WhatsApp Us</a>
+        <a href="tel:+18763630400" class="tap-target bg-white border-2 border-forest text-forest rounded-full px-6 font-[800]">Call Now</a>
+      </div>
+    <div class="lg:col-span-5">
+      <div class="bg-white rounded-[22px] card-shadow border border-[#e6dcca] p-5 sm:p-6">
+        <div class="font-display text-[24px] font-[700]">WhatsApp Auto-Reply Pack</div>
+        <p class="text-[14.5px] text-[#466452] mt-2 leading-relaxed">Ready-made greeting, away message, and quick replies for your Fruitegetable VineYard WhatsApp Business – with April Produce + May Meat prices baked in.</p>
+        <a href="Fruitegetable_VineYard_WhatsApp_AutoReply_v2.txt" download="Fruitegetable_VineYard_WhatsApp_AutoReply_v2.txt" class="tap-target mt-3 inline-flex items-center bg-[#f6f0de] border-2 border-[#d9c38a] text-[#3b2d18] rounded-full px-5 font-[800] text-[15px]">⬇ Download Auto-Reply Pack (.txt)</a>
+        <div class="text-[12.5px] text-[#6a7a65] mt-2">WhatsApp Business → Settings → Business tools → Greeting / Away / Quick replies → paste.</div>
+      </div>
+      <div class="bg-[#f7f2e4] rounded-[22px] border border-[#e3d5b9] p-5 mt-4 text-[14.5px] text-[#3c4f43]">
+        <strong>Market days:</strong> Brown's Town &amp; Ocho Rios. Farmgate pickup daily 7am–6pm. Delivery in St. Ann for orders &gt; J$5,000. Islandwide via Knutsford on request.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="border-t border-[#ddd0b6] bg-[#efe6d4] text-[#3b4f42]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 text-[14.5px] flex flex-wrap items-center justify-between gap-4">
+    <div>
+      <div class="font-display text-[20px] font-[700] text-forest">Fruitegetable VineYard</div>
+      <div>Orange Hill • St. Ann, Jamaica • © 2026</div>
+      <div class="text-[12.5px] text-[#5e7162]">v10 – Affiliate Market + Android Upload Edition</div>
+    </div>
+    <div class="flex flex-wrap gap-4 items-center">
+      <a href="#photo-manager" class="underline font-[700]">Photo Manager</a>
+      <button id="footerResetPhotosBtn" class="underline font-[700] text-[#7a3b1d]">Reset All Photos</button>
+      <a href="mailto:orda.com173@gmail.com" class="underline">orda.com173@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating Call / WhatsApp -->
+<div class="fixed bottom-5 right-4 z-40 flex flex-col gap-3">
+  <a href="tel:+18763630400" class="w-14 h-14 rounded-full bg-forest text-[#f7f1de] shadow-lg flex items-center justify-center text-[22px] font-[800]" aria-label="Call">📞</a>
+  <a href="https://wa.me/18763630400?text=Hi%20Fruitegetable%20VineYard!" target="_blank" rel="noopener" class="w-14 h-14 rounded-full bg-[#25D366] text-[#08331a] shadow-lg flex items-center justify-center text-[22px] font-[900]" aria-label="WhatsApp">💬</a>
+</div>
+
+<!-- CART DRAWER -->
+<div id="cartDrawer" class="fixed inset-0 z-[60] hidden" aria-hidden="true">
+  <div id="cartBackdrop" class="absolute inset-0 bg-black/45"></div>
+  <aside class="absolute right-0 top-0 h-full w-full sm:w-[420px] bg-cream shadow-2xl flex flex-col">
+    <div class="px-5 py-4 border-b border-[#e0d4bc] flex items-center justify-between">
+      <div class="font-display text-[26px] font-[700]">Your Cart</div>
+      <button id="closeCartBtn" class="tap-target text-[28px] leading-none px-2" aria-label="Close">×</button>
+    </div>
+    <div id="cartItems" class="flex-1 overflow-auto px-5 py-4 space-y-3 no-scrollbar">
+      <!-- JS -->
+    </div>
+    <div class="px-5 py-4 border-t border-[#e0d4bc] bg-[#f5eee0]">
+      <div class="flex items-center justify-between text-[17px] font-[800] mb-3">
+        <span>Total</span>
+        <span id="cartTotal">J$0</span>
+      </div>
+      <button id="whatsappOrderBtn" class="tap-target tap-lg w-full bg-[#25D366] text-[#0b2f18] rounded-full font-[900] text-[16.5px] shadow">Send Order via WhatsApp</button>
+      <button id="clearCartBtn" class="tap-target w-full mt-2 rounded-full border-2 border-[#d0c0a4] bg-white font-[750] text-[14.5px]">Clear Cart</button>
+      <div class="text-[11.5px] text-[#5c705f] mt-2 text-center">Farmgate pickup Orange Hill • Delivery St. Ann on market days</div>
+    </div>
+  </aside>
+</div>
+
+<!-- Photo compressing toast -->
+<div id="photoToast" class="fixed left-1/2 -translate-x-1/2 bottom-20 z-[70] bg-[#1a3d2a] text-[#f5edd6] px-4 py-3 rounded-full text-[14px] font-[800] shadow-xl hidden">
+  <span class="spin mr-1">⚙️</span><span id="photoToastText">Compressing…</span>
+</div>
+
+<script>
+/* --------- Data --------- */
+const PRODUCE = [
+  {id:'cabbage_green', name:'Cabbage Green', price:66},
+  {id:'carrot', name:'Carrot', price:88},
+  {id:'pak_choi', name:'Pak Choi', price:88},
+  {id:'pumpkin', name:'Pumpkin', price:110},
+  {id:'sweet_pepper_green', name:'Sweet Pepper Green', price:110},
+  {id:'tomato_plummy', name:'Tomato Plummy', price:110},
+  {id:'cucumber', name:'Cucumber', price:132},
+  {id:'irish_potato', name:'Irish Potato', price:176},
+  {id:'tomato_salad', name:'Tomato Salad', price:176},
+  {id:'string_beans', name:'String Beans', price:220},
+  {id:'sweet_pepper_gh_green', name:'Sweet Pepper GH Green', price:330},
+  {id:'sweet_potato', name:'Sweet Potato', price:386},
+  {id:'lettuce_iceberg', name:'Lettuce Iceberg', price:440},
+  {id:'lettuce_romaine', name:'Lettuce Romaine', price:440},
+  {id:'hot_pepper_wir', name:'Hot Pepper West Indian Red', price:440},
+  {id:'dasheen', name:'Dasheen', price:440},
+  {id:'coco', name:'Coco', price:660},
+  {id:'ginger', name:'Ginger', price:660},
+  {id:'scotch_bonnet', name:'Scotch Bonnet', price:660},
+  {id:'sweet_pepper_red_gh', name:'Sweet Pepper Red GH', price:770},
+  {id:'sweet_pepper_yellow_gh', name:'Sweet Pepper Yellow GH', price:770},
+  {id:'yam_yellow', name:'Yam Yellow', price:1100},
+];
+const MEAT = [
+  {id:'beef', name:'Beef', price:1100},
+  {id:'chevon', name:'Chevon (Goat)', price:3300},
+  {id:'pork_finishers', name:'Pork – Finishers', price:770},
+  {id:'broiler', name:'Broiler Chicken', price:770},
+  {id:'snappers', name:'Snappers', price:2200},
+  {id:'parrot_fish', name:'Parrot Fish', price:2200},
+  {id:'grunt_fish', name:'Grunt Fish', price:2090},
+  {id:'tilapia', name:'Tilapia', price:1540},
+  {id:'eggs_flat', name:'Eggs – Flat (30)', price:1500},
+];
+const FARM_PRODUCTS = [
+  ...PRODUCE.map(p=>({...p, cat:'produce'})),
+  ...MEAT.map(m=>({...m, cat:'meat'}))
+];
+
+const AFFILIATES = [
+  {id:'aff_scale', name:'Digital Kitchen Scale', cat:'Farm Tools', note:'Weigh produce accurately'},
+  {id:'aff_peeler', name:'Yam / Dasheen Peeler Gloves', cat:'Farm Tools', note:'Save your hands at harvest'},
+  {id:'aff_bottles', name:'Scotch Bonnet Hot Sauce Bottles 12pk', cat:'Kitchen & Preservation', note:'Bottle your own pepper sauce'},
+  {id:'aff_vacuum', name:'Vacuum Sealer', cat:'Kitchen & Preservation', note:'Preserve callaloo & meat'},
+  {id:'aff_dehydrator', name:'Food Dehydrator', cat:'Kitchen & Preservation', note:'Dry ginger, peppers'},
+  {id:'aff_drip', name:'Drip Irrigation Kit', cat:'Farm Tools', note:'Small farm water saver'},
+  {id:'aff_seeds', name:'Callaloo / Pak Choi Seeds Heirloom', cat:'Seeds & Growing', note:'Jamaican greens'},
+  {id:'aff_crates', name:'Produce Crates Stackable', cat:'Farm Tools', note:'Market-day transport'},
+  {id:'aff_cooler', name:'Cooler Box 50L', cat:'Farm Tools', note:'Keep fish / meat cold'},
+  {id:'aff_solar', name:'Solar Garden Lights', cat:'Farm Tools', note:'Light up the farmyard'},
+  {id:'aff_compost', name:'Compost Bin', cat:'Seeds & Growing', note:'Turn scraps to soil'},
+  {id:'aff_dutchpot', name:'Cast Iron Dutch Pot', cat:'Kitchen & Preservation', note:'Jamaican cooking essential'},
+];
+
+const GALLERY_SLOTS = [
+  {key:'fv_gallery_1', label:'Farm Gate – Orange Hill'},
+  {key:'fv_gallery_2', label:'Market Morning'},
+  {key:'fv_gallery_3', label:'Fresh Harvest'},
+  {key:'fv_gallery_4', label:'VineYard Team'},
+  {key:'fv_gallery_5', label:'Packing Day'},
+  {key:'fv_gallery_6', label:'St. Ann Sun'},
+];
+
+let DEFAULT_PHOTO = '';
+document.addEventListener('DOMContentLoaded', ()=>{
+  DEFAULT_PHOTO = document.getElementById('fv-default-photo-img')?.src || '';
+  initApp();
+});
+
+function photoKeyFarm(id){ return 'fv_photo_' + id; }
+function photoKeyAff(id){ return 'fv_affphoto_' + id; }
+
+const ALL_PHOTO_KEYS = [
+  ...FARM_PRODUCTS.map(p=> photoKeyFarm(p.id)),
+  ...GALLERY_SLOTS.map(g=> g.key),
+  ...AFFILIATES.map(a=> photoKeyAff(a.id))
+]; // 31 + 6 + 12 = 49
+
+/* ---------- Photo handling ---------- */
+function showToast(msg, ms=2200){
+  const t = document.getElementById('photoToast');
+  document.getElementById('photoToastText').textContent = msg;
+  t.classList.remove('hidden');
+  clearTimeout(showToast._timer);
+  showToast._timer = setTimeout(()=> t.classList.add('hidden'), ms);
+}
+
+async function compressImage(file, maxDim=1200, quality=0.82){
+  const bitmap = await createImageBitmap(file).catch(async ()=>{
+    return new Promise((res, rej)=>{
+      const img = new Image();
+      img.onload = ()=> res(img);
+      img.onerror = rej;
+      img.src = URL.createObjectURL(file);
+    });
+  });
+  const w = bitmap.width || bitmap.naturalWidth;
+  const h = bitmap.height || bitmap.naturalHeight;
+  const scale = Math.min(1, maxDim / Math.max(w,h));
+  const cw = Math.round(w * scale);
+  const ch = Math.round(h * scale);
+  const canvas = document.createElement('canvas');
+  canvas.width = cw; canvas.height = ch;
+  const ctx = canvas.getContext('2d');
+  ctx.drawImage(bitmap, 0, 0, cw, ch);
+  let dataUrl = canvas.toDataURL('image/jpeg', quality);
+  // If still huge, try again smaller
+  if(dataUrl.length > 900000){
+    canvas.width = Math.round(cw * 0.78); canvas.height = Math.round(ch * 0.78);
+    ctx.drawImage(bitmap,0,0,canvas.width, canvas.height);
+    dataUrl = canvas.toDataURL('image/jpeg', 0.72);
+  }
+  return dataUrl;
+}
+
+function dataUrlKB(dataUrl){
+  // rough: base64 ~ 1.37x
+  const b64 = dataUrl.split(',')[1] || '';
+  return Math.round((b64.length * 0.75) / 1024);
+}
+
+async function handlePhoto(storageKey, file){
+  if(!file) return;
+  if(!file.type.startsWith('image/')){
+    alert('Please choose an image file.');
+    return;
+  }
+  showToast('Compressing…');
+  try{
+    const dataUrl = await compressImage(file, 1200, 0.82);
+    try{
+      localStorage.setItem(storageKey, dataUrl);
+    }catch(e){
+      // QuotaExceeded
+      showToast('Storage full', 2600);
+      alert('Phone storage full – Export your photos, then Reset All.\n\nSettings → Photo Manager → Export Photos, then Reset All, then Import what you need.');
+      return;
+    }
+    const kb = dataUrlKB(dataUrl);
+    refreshPhotoUI(storageKey, dataUrl, kb);
+    updatePhotoCounter();
+    updateStorageMeter();
+    showToast('✓ Saved – ' + kb + 'KB', 1800);
+  }catch(err){
+    console.error(err);
+    alert('Could not process that photo. Try a smaller image.');
+    showToast('Failed', 1600);
+  }
+}
+
+function getPhotoUrl(storageKey){
+  return localStorage.getItem(storageKey) || DEFAULT_PHOTO;
+}
+function hasCustomPhoto(storageKey){
+  return !!localStorage.getItem(storageKey);
+}
+
+function refreshPhotoUI(storageKey, dataUrl, kb){
+  document.querySelectorAll(`[data-photo-key="${CSS.escape(storageKey)}"]`).forEach(img=>{
+    img.src = dataUrl;
+  });
+  document.querySelectorAll(`[data-photo-badge="${CSS.escape(storageKey)}"]`).forEach(b=>{
+    b.classList.remove('hidden');
+    if(kb) b.textContent = '✓ Your Photo – ' + kb + 'KB';
+    else b.textContent = '✓ Your Photo';
+  });
+}
+
+/* Global file change handler used by inline onchange */
+window._photoChange = (storageKey, inputEl) => {
+  const file = inputEl.files && inputEl.files[0];
+  if(file) handlePhoto(storageKey, file);
+  // reset input so same file can be chosen again
+  inputEl.value = '';
+};
+
+/* ---------- Cart ---------- */
+let cart = {};
+function addToCart(productId){
+  const prod = FARM_PRODUCTS.find(p=>p.id===productId);
+  if(!prod) return;
+  cart[productId] = (cart[productId] || 0) + 1;
+  updateCartUI();
+  openCart();
+}
+function changeQty(productId, delta){
+  if(!cart[productId]) return;
+  cart[productId] += delta;
+  if(cart[productId] <= 0) delete cart[productId];
+  updateCartUI();
+}
+function cartCountTotal(){
+  return Object.values(cart).reduce((a,b)=>a+b,0);
+}
+function cartTotalJMD(){
+  let t=0;
+  for(const id in cart){
+    const prod = FARM_PRODUCTS.find(p=>p.id===id);
+    if(prod) t += prod.price * cart[id];
+  }
+  return t;
+}
+function updateCartUI(){
+  document.getElementById('cartCount').textContent = cartCountTotal();
+  const wrap = document.getElementById('cartItems');
+  wrap.innerHTML = '';
+  if(Object.keys(cart).length===0){
+    wrap.innerHTML = '<div class="text-[15px] text-[#5c705f]">Your cart is empty. Add some Orange Hill produce!</div>';
+  } else {
+    for(const id in cart){
+      const prod = FARM_PRODUCTS.find(p=>p.id===id);
+      if(!prod) continue;
+      const qty = cart[id];
+      const row = document.createElement('div');
+      row.className = 'flex items-center justify-between gap-3 bg-white rounded-xl border border-[#e8dcc7] px-3 py-3';
+      row.innerHTML = `
+        <div class="min-w-0">
+          <div class="font-[800] text-[15.5px]">${prod.name}</div>
+          <div class="text-[13px] text-[#56705f]">J$${prod.price.toLocaleString()} ea</div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button class="tap-target w-11 h-11 rounded-full bg-[#f1ead8] font-[900]" onclick="changeQty('${id}', -1)">−</button>
+          <div class="w-7 text-center font-[800]">${qty}</div>
+          <button class="tap-target w-11 h-11 rounded-full bg-[#f1ead8] font-[900]" onclick="changeQty('${id}', 1)">+</button>
+        </div>
+      `;
+      wrap.appendChild(row);
+    }
+  }
+  document.getElementById('cartTotal').textContent = 'J$' + cartTotalJMD().toLocaleString();
+}
+function openCart(){ document.getElementById('cartDrawer').classList.remove('hidden'); }
+function closeCart(){ document.getElementById('cartDrawer').classList.add('hidden'); }
+
+/* ---------- Render Shop ---------- */
+function renderShop(filter='all', search=''){
+  const grid = document.getElementById('shopGrid');
+  grid.innerHTML = '';
+  const s = search.toLowerCase().trim();
+  const items = FARM_PRODUCTS.filter(p=>{
+    if(filter!=='all' && p.cat !== filter) return false;
+    if(s && !p.name.toLowerCase().includes(s)) return false;
+    return true;
+  });
+  if(items.length===0){
+    grid.innerHTML = '<div class="col-span-full text-[#5c705f]">No items match.</div>';
+    return;
+  }
+  items.forEach(p=>{
+    const key = photoKeyFarm(p.id);
+    const photoUrl = getPhotoUrl(key);
+    const hasPhoto = hasCustomPhoto(key);
+    const el = document.createElement('div');
+    el.className = 'bg-white rounded-[22px] card-shadow border border-[#e6dcca] overflow-hidden flex flex-col';
+    el.innerHTML = `
+      <div class="relative product-img-wrap">
+        <img data-photo-key="${key}" src="${photoUrl}" alt="${p.name}" class="w-full h-48 object-cover">
+        <div data-photo-badge="${key}" class="your-photo-badge absolute top-3 left-3 ${hasPhoto ? '' : 'hidden'}">${hasPhoto ? '✓ Your Photo' : ''}</div>
+        <div class="absolute top-3 right-3 text-[11.5px] font-[800] bg-white/90 rounded-full px-2.5 py-1 text-[#3a5a44]">${p.cat === 'produce' ? 'Produce' : 'Meat'}</div>
+      </div>
+      <div class="p-4 flex-1 flex flex-col">
+        <div class="font-display text-[22px] font-[700] leading-tight">${p.name}</div>
+        <div class="text-[17px] font-[800] text-[#2c5b3a] mt-1">J$${p.price.toLocaleString()} <span class="text-[13px] text-[#5a7361] font-[700]">/ lb</span></div>
+        <button onclick="addToCart('${p.id}')" class="tap-target mt-3 w-full bg-forest text-[#f8f1de] rounded-full font-[800] py-[12px]">Add to Cart</button>
+        <div class="mt-3 grid grid-cols-2 gap-2">
+          <label class="photo-btn text-[13.5px]">
+            📷 Take Photo
+            <input type="file" accept="image/*" capture="environment" class="sr-file" onchange="window._photoChange('${key}', this)">
+          </label>
+          <label class="photo-btn secondary text-[13.5px]">
+            🖼️ Gallery
+            <input type="file" accept="image/*" class="sr-file" onchange="window._photoChange('${key}', this)">
+          </label>
+        </div>
+        ${hasPhoto ? `<button class="link-quiet mt-2 text-left" onclick="resetPhoto('${key}')">Reset Photo</button>` : ''}
+      </div>
+    `;
+    grid.appendChild(el);
+  });
+}
+
+/* ---------- Price tables ---------- */
+function renderPriceTables(filter=''){
+  const s = filter.toLowerCase();
+  const pBody = document.querySelector('#producePriceTable tbody');
+  pBody.innerHTML = '';
+  PRODUCE.filter(i => !s || i.name.toLowerCase().includes(s)).forEach(i=>{
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td class="px-4 py-[10px] font-[650]">${i.name}</td><td class="px-4 py-[10px] text-right font-[800]">J$${i.price.toLocaleString()}</td>`;
+    pBody.appendChild(tr);
+  });
+  const mBody = document.querySelector('#meatPriceTable tbody');
+  mBody.innerHTML = '';
+  MEAT.filter(i => !s || i.name.toLowerCase().includes(s)).forEach(i=>{
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td class="px-4 py-[10px] font-[650]">${i.name}</td><td class="px-4 py-[10px] text-right font-[800]">J$${i.price.toLocaleString()}</td>`;
+    mBody.appendChild(tr);
+  });
+}
+
+/* ---------- Affiliate ---------- */
+function getAffTag(){
+  return localStorage.getItem('fv_aff_tag') || 'fruitegetable-20';
+}
+function getAffLink(id, name){
+  const saved = localStorage.getItem('fv_afflink_'+id);
+  if(saved) return saved;
+  const tag = encodeURIComponent(getAffTag());
+  return 'https://www.amazon.com/s?k=' + encodeURIComponent(name) + '&tag=' + tag;
+}
+function saveAffLink(id){
+  const current = localStorage.getItem('fv_afflink_'+id) || '';
+  const url = prompt('Paste your affiliate link for this product:\nLeave blank to use Amazon search with your tag.', current);
+  if(url === null) return;
+  if(url.trim() === ''){
+    localStorage.removeItem('fv_afflink_'+id);
+    alert('Link cleared – will use Amazon search with your tag.');
+  } else {
+    localStorage.setItem('fv_afflink_'+id, url.trim());
+  }
+  renderAffiliate(affCurrentFilter);
+  renderPmAff();
+}
+function resetAffLink(id){
+  if(!confirm('Reset affiliate link?')) return;
+  localStorage.removeItem('fv_afflink_'+id);
+  renderAffiliate(affCurrentFilter);
+  renderPmAff();
+}
+
+let affCurrentFilter = 'all';
+function renderAffiliate(filter='all'){
+  affCurrentFilter='all';
+  const grid = document.getElementById('affiliateGrid');
+  if(!grid) return;
+  const f = filter;
+  affCurrentFilter = f;
+  grid.innerHTML = '';
+  AFFILIATES.filter(a => f==='all' || a.cat===f).forEach(a=>{
+    const key = photoKeyAff(a.id);
+    const photoUrl = getPhotoUrl(key);
+    const hasPhoto = hasCustomPhoto(key);
+    const linkSaved = !!localStorage.getItem('fv_afflink_'+a.id);
+    const shopUrl = getAffLink(a.id, a.name);
+    const el = document.createElement('div');
+    el.className = 'bg-white rounded-[22px] card-shadow border border-[#e6dcca] overflow-hidden flex flex-col';
+    el.innerHTML = `
+      <div class="relative product-img-wrap">
+        <img data-photo-key="${key}" src="${photoUrl}" alt="${a.name}" class="w-full h-48 object-cover">
+        <div data-photo-badge="${key}" class="your-photo-badge absolute top-3 left-3 ${hasPhoto ? '' : 'hidden'}">${hasPhoto ? '✓ Your Photo' : ''}</div>
+      </div>
+      <div class="p-4 flex-1 flex flex-col">
+        <div class="flex items-center gap-2 flex-wrap mb-1">
+          <span class="pill">${a.cat}</span>
+          ${linkSaved ? '<span class="text-[11.5px] font-[800] text-vine">✓ Link set</span>' : ''}
+        </div>
+        <div class="font-display text-[20px] font-[700] leading-tight">${a.name}</div>
+        <div class="text-[13.5px] text-[#4d6a56] mt-1">${a.note || ''}</div>
+        <div class="mt-3 grid grid-cols-2 gap-2">
+          <label class="photo-btn text-[13.5px]">
+            📷 Take Photo
+            <input type="file" accept="image/*" capture="environment" class="sr-file" onchange="window._photoChange('${key}', this)">
+          </label>
+          <label class="photo-btn secondary text-[13.5px]">
+            🖼️ Gallery
+            <input type="file" accept="image/*" class="sr-file" onchange="window._photoChange('${key}', this)">
+          </label>
+        </div>
+        <div class="mt-3 flex gap-2">
+          <button onclick="saveAffLink('${a.id}')" class="tap-target flex-1 bg-[#f6f0de] border-2 border-[#d8c597] rounded-full font-[800] text-[14px]">🔗 Edit Link</button>
+          <a href="${shopUrl}" target="_blank" rel="noopener sponsored" class="tap-target flex-1 bg-forest text-[#f7f1de] rounded-full font-[800] text-[14px] flex items-center justify-center">Shop →</a>
+        </div>
+        <div class="mt-2 flex gap-4 text-[12.5px]">
+          ${hasPhoto ? `<button class="link-quiet" onclick="resetPhoto('${key}')">Reset Photo</button>` : `<span class="opacity-60">—</span>`}
+          ${linkSaved ? `<button class="link-quiet" onclick="resetAffLink('${a.id}')">Reset Link</button>` : ''}
+        </div>
+      </div>
+    `;
+    grid.appendChild(el);
+  });
+}
+
+/* ---------- Gallery section ---------- */
+function renderGallery(){
+  const grid = document.getElementById('galleryGrid');
+  if(!grid) return;
+  grid.innerHTML = '';
+  GALLERY_SLOTS.forEach(g=>{
+    const key = g.key;
+    const photoUrl = getPhotoUrl(key);
+    const hasPhoto = hasCustomPhoto(key);
+    const el = document.createElement('div');
+    el.className = 'bg-white rounded-[22px] card-shadow border border-[#e6dcca] overflow-hidden';
+    el.innerHTML = `
+      <div class="relative">
+        <img data-photo-key="${key}" src="${photoUrl}" alt="${g.label}" class="w-full h-[230px] object-cover bg-[#e5dcc8]">
+        <div data-photo-badge="${key}" class="your-photo-badge absolute top-3 left-3 ${hasPhoto ? '' : 'hidden'}">${hasPhoto ? '✓ Your Photo' : ''}</div>
+        <div class="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-black/55 to-transparent text-white font-[800]">${g.label}</div>
+      </div>
+      <div class="p-3 grid grid-cols-2 gap-2">
+        <label class="photo-btn text-[13.5px]">📷 Take Photo
+          <input type="file" accept="image/*" capture="environment" class="sr-file" onchange="window._photoChange('${key}', this)">
+        </label>
+        <label class="photo-btn secondary text-[13.5px]">🖼️ Gallery
+          <input type="file" accept="image/*" class="sr-file" onchange="window._photoChange('${key}', this)">
+        </label>
+      </div>
+      ${hasPhoto ? `<div class="px-3 pb-3"><button class="link-quiet" onclick="resetPhoto('${key}')">Reset Photo</button></div>` : ''}
+    `;
+    grid.appendChild(el);
+  });
+}
+
+/* ---------- Photo Manager grids ---------- */
+function pmTileHtml(key, label, sub=''){
+  const photoUrl = getPhotoUrl(key);
+  const hasPhoto = hasCustomPhoto(key);
+  return `
+    <div class="bg-white rounded-[18px] border border-[#e4d8c2] overflow-hidden soft-shadow">
+      <div class="relative">
+        <img data-photo-key="${key}" src="${photoUrl}" class="w-full h-32 object-cover bg-[#e9e0cd]" alt="">
+        <div data-photo-badge="${key}" class="your-photo-badge absolute top-2 left-2 text-[11px] ${hasPhoto ? '' : 'hidden'}">✓ Your Photo</div>
+      </div>
+      <div class="p-3">
+        <div class="font-[800] text-[14.5px] leading-tight min-h-[38px]">${label}</div>
+        ${sub ? `<div class="text-[11.5px] text-[#5a7161] -mt-1 mb-1">${sub}</div>` : ''}
+        <div class="grid grid-cols-2 gap-1.5 mt-2">
+          <label class="photo-btn" style="font-size:12.5px; padding:8px 8px; min-height:44px">📷 Take
+            <input type="file" accept="image/*" capture="environment" class="sr-file" onchange="window._photoChange('${key}', this)">
+          </label>
+          <label class="photo-btn secondary" style="font-size:12.5px; padding:8px 8px; min-height:44px">🖼️ Gallery
+            <input type="file" accept="image/*" class="sr-file" onchange="window._photoChange('${key}', this)">
+          </label>
+        </div>
+        ${hasPhoto ? `<button class="link-quiet mt-1.5" onclick="resetPhoto('${key}')">Remove</button>` : ''}
+      </div>
+    </div>
+  `;
+}
+function renderPmFarm(){
+  const grid = document.getElementById('pmFarmGrid');
+  grid.innerHTML = FARM_PRODUCTS.map(p=>{
+    const key = photoKeyFarm(p.id);
+    return pmTileHtml(key, p.name, p.cat === 'produce' ? 'Produce' : 'Meat');
+  }).join('');
+}
+function renderPmGallery(){
+  const grid = document.getElementById('pmGalleryGrid');
+  grid.innerHTML = GALLERY_SLOTS.map(g=> pmTileHtml(g.key, g.label, 'Gallery')).join('');
+}
+function renderPmAff(){
+  const grid = document.getElementById('pmAffGrid');
+  if(!grid) return;
+  grid.innerHTML = AFFILIATES.map(a=>{
+    const key = photoKeyAff(a.id);
+    const linkSaved = !!localStorage.getItem('fv_afflink_'+a.id);
+    const extra = `<div class="flex gap-3 mt-1 text-[11.5px]"><button class="link-quiet" onclick="saveAffLink('${a.id}')">🔗 Edit Link</button>${linkSaved ? `<button class="link-quiet" onclick="resetAffLink('${a.id}')">Reset Link</button>` : ''}</div>`;
+    const base = pmTileHtml(key, a.name, a.cat);
+    // inject link edit buttons just after the Remove link – simpler: append
+    return base.replace('</div>\n  </div>\n', extra + '</div></div>');
+  }).join('');
+}
+
+/* ---------- Photo counter / storage ---------- */
+function updatePhotoCounter(){
+  const count = ALL_PHOTO_KEYS.filter(k => localStorage.getItem(k)).length;
+  const el = document.getElementById('photoCounter');
+  if(el) el.textContent = count + ' / 49';
+}
+function updateStorageMeter(){
+  let totalChars = 0;
+  for(let i=0;i<localStorage.length;i++){
+    const k = localStorage.key(i);
+    if(k && k.startsWith('fv_')){
+      totalChars += k.length + (localStorage.getItem(k)?.length || 0);
+    }
+  }
+  const mb = (totalChars * 2 / 1024 / 1024).toFixed(1);
+  const el = document.getElementById('storageMeter');
+  if(!el) return;
+  el.textContent = `~${mb} MB used`;
+  if(parseFloat(mb) > 4){
+    el.classList.add('text-red-700','font-[800]');
+    el.textContent += ' – almost full, export & reset';
+  } else {
+    el.classList.remove('text-red-700','font-[800]');
+  }
+}
+
+/* Reset photo */
+function resetPhoto(key){
+  if(!confirm('Remove this photo?')) return;
+  localStorage.removeItem(key);
+  refreshPhotoUI(key, DEFAULT_PHOTO, 0);
+  document.querySelectorAll(`[data-photo-badge="${CSS.escape(key)}"]`).forEach(b=> b.classList.add('hidden'));
+  // re-render sections that conditionally show reset links
+  renderShop(
+    document.querySelector('#shopFilters .chip.active')?.dataset.filter || 'all',
+    document.getElementById('shopSearch').value
+  );
+  renderAffiliate(affCurrentFilter);
+  renderGallery();
+  renderPmFarm(); renderPmGallery(); renderPmAff();
+  updatePhotoCounter();
+  updateStorageMeter();
+}
+
+/* ---------- Export / Import ---------- */
+function exportPhotos(){
+  const data = {
+    version: 'fv-v10',
+    date: new Date().toISOString(),
+    aff_tag: localStorage.getItem('fv_aff_tag') || '',
+    photos: {},
+    aff_links: {}
+  };
+  ALL_PHOTO_KEYS.forEach(k=>{
+    const v = localStorage.getItem(k);
+    if(v) data.photos[k] = v;
+  });
+  AFFILIATES.forEach(a=>{
+    const l = localStorage.getItem('fv_afflink_'+a.id);
+    if(l) data.aff_links[a.id] = l;
+  });
+  const blob = new Blob([JSON.stringify(data)], {type:'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = 'fruitegetable-photos-export.json';
+  a.click();
+  URL.revokeObjectURL(url);
+  showToast('Exported ✓', 1500);
+}
+async function importPhotosFile(file){
+  if(!file) return;
+  try{
+    const text = await file.text();
+    const data = JSON.parse(text);
+    let n = 0;
+    if(data.photos){
+      for(const k in data.photos){
+        if(ALL_PHOTO_KEYS.includes(k)){
+          try{ localStorage.setItem(k, data.photos[k]); n++; }catch(e){ alert('Storage full while importing – stopped at '+n+' photos.'); break; }
+        }
+      }
+    }
+    if(data.aff_links){
+      for(const id in data.aff_links){
+        localStorage.setItem('fv_afflink_'+id, data.aff_links[id]);
+      }
+    }
+    if(data.aff_tag){
+      localStorage.setItem('fv_aff_tag', data.aff_tag);
+    }
+    alert('Import complete. Photos restored: ' + n);
+    location.reload();
+  }catch(e){
+    alert('Import failed – invalid file.');
+  }
+}
+
+/* Bulk upload */
+async function bulkUploadFiles(files){
+  const status = document.getElementById('bulkStatus');
+  status.classList.remove('hidden');
+  const fileList = Array.from(files).filter(f=>f.type.startsWith('image/'));
+  if(fileList.length===0){ status.textContent='No images selected.'; return; }
+  let saved = 0;
+  for(let i=0;i<fileList.length;i++){
+    const file = fileList[i];
+    // find next empty photo slot
+    let targetKey = ALL_PHOTO_KEYS.find(k => !localStorage.getItem(k));
+    if(!targetKey){
+      alert('All 49 photo slots are filled. Reset some photos first.');
+      break;
+    }
+    status.textContent = `Processing ${i+1}/${fileList.length}… (${saved} saved)`;
+    try{
+      const dataUrl = await compressImage(file);
+      try{
+        localStorage.setItem(targetKey, dataUrl);
+        saved++;
+        refreshPhotoUI(targetKey, dataUrl, dataUrlKB(dataUrl));
+      }catch(e){
+        alert('Phone storage full – Export your photos, then Reset All.');
+        break;
+      }
+    }catch(e){ /* skip */ }
+    updatePhotoCounter(); updateStorageMeter();
+  }
+  status.textContent = `Bulk upload complete – ${saved} / ${fileList.length} photos saved.`;
+  // re-render to show new photos / reset links
+  renderShop(document.querySelector('#shopFilters .chip.active')?.dataset.filter || 'all', document.getElementById('shopSearch').value);
+  renderAffiliate(affCurrentFilter);
+  renderGallery();
+  renderPmFarm(); renderPmGallery(); renderPmAff();
+}
+
+/* Reset all photos */
+function resetAllPhotos(){
+  if(!confirm('Reset ALL 49 photos + affiliate links + tag on this phone? This cannot be undone. Export first if you want a backup.')) return;
+  ALL_PHOTO_KEYS.forEach(k=> localStorage.removeItem(k));
+  AFFILIATES.forEach(a=> localStorage.removeItem('fv_afflink_'+a.id));
+  localStorage.removeItem('fv_aff_tag');
+  alert('All photos and affiliate links reset.');
+  location.reload();
+}
+
+/* ---------- WhatsApp order / share price list ---------- */
+function buildWhatsAppOrderText(){
+  const lines = [];
+  lines.push('Fruitegetable VineYard Order – Orange Hill');
+  lines.push('');
+  for(const id in cart){
+    const prod = FARM_PRODUCTS.find(p=>p.id===id);
+    if(prod) lines.push(`• ${prod.name} x${cart[id]} – J$${(prod.price*cart[id]).toLocaleString()}`);
+  }
+  lines.push('');
+  lines.push(`Total: J$${cartTotalJMD().toLocaleString()}`);
+  lines.push('');
+  lines.push('Name:');
+  lines.push('Pickup / Delivery:');
+  lines.push('Phone:');
+  return lines.join('\n');
+}
+function sendWhatsAppOrder(){
+  if(Object.keys(cart).length===0){ alert('Your cart is empty.'); return; }
+  const text = encodeURIComponent(buildWhatsAppOrderText());
+  window.open('https://wa.me/18763630400?text=' + text, '_blank');
+}
+
+function buildPriceListText(){
+  let t = 'Fruitegetable VineYard – Orange Hill, St. Ann\n';
+  t += '1-876-363-0400 / 1-876-439-7187\n\n';
+  t += 'PRODUCE – April 25, 2026\n';
+  PRODUCE.forEach(i=>{ t += `${i.name} – J$${i.price}\n`; });
+  t += '\nMEAT & FISH – May 2026\n';
+  MEAT.forEach(i=>{ t += `${i.name} – J$${i.price}\n`; });
+  t += '\nOrder via WhatsApp: https://wa.me/18763630400\n';
+  return t;
+}
+async function sharePriceList(){
+  const text = buildPriceListText();
+  if(navigator.share){
+    try{ await navigator.share({title:'Fruitegetable VineYard Price List', text}); return; }catch(e){}
+  }
+  try{
+    await navigator.clipboard.writeText(text);
+    alert('Price list copied to clipboard!');
+  }catch(e){
+    prompt('Copy price list:', text);
+  }
+}
+
+/* ---------- Init ---------- */
+function initApp(){
+  // Shop filters
+  document.querySelectorAll('#shopFilters .chip').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      document.querySelectorAll('#shopFilters .chip').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      renderShop(btn.dataset.filter, document.getElementById('shopSearch').value);
+    });
+  });
+  document.getElementById('shopSearch').addEventListener('input', e=>{
+    const activeFilter = document.querySelector('#shopFilters .chip.active')?.dataset.filter || 'all';
+    renderShop(activeFilter, e.target.value);
+  });
+
+  // Price search
+  document.getElementById('priceSearch').addEventListener('input', e=> renderPriceTables(e.target.value));
+  document.getElementById('sharePriceListBtn').addEventListener('click', sharePriceList);
+
+  // Cart drawer
+  document.getElementById('cartBtn').addEventListener('click', openCart);
+  document.getElementById('closeCartBtn').addEventListener('click', closeCart);
+  document.getElementById('cartBackdrop').addEventListener('click', closeCart);
+  document.getElementById('clearCartBtn').addEventListener('click', ()=>{
+    cart = {}; updateCartUI();
+  });
+  document.getElementById('whatsappOrderBtn').addEventListener('click', sendWhatsAppOrder);
+
+  // Affiliate filters
+  document.querySelectorAll('#affFilters .chip').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      document.querySelectorAll('#affFilters .chip').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      renderAffiliate(btn.dataset.aff);
+    });
+  });
+  // Affiliate tag manager
+  const affTagInput = document.getElementById('affTagInput');
+  affTagInput.value = getAffTag();
+  document.getElementById('affTagSaveBtn').addEventListener('click', ()=>{
+    const tag = affTagInput.value.trim() || 'fruitegetable-20';
+    localStorage.setItem('fv_aff_tag', tag);
+    document.getElementById('affTagStatus').classList.remove('hidden');
+    setTimeout(()=>document.getElementById('affTagStatus').classList.add('hidden'), 1800);
+    renderAffiliate(affCurrentFilter);
+  });
+
+  // Photo manager tools
+  document.getElementById('exportPhotosBtn').addEventListener('click', exportPhotos);
+  document.getElementById('importPhotosInput').addEventListener('change', e=>{
+    if(e.target.files[0]) importPhotosFile(e.target.files[0]);
+    e.target.value='';
+  });
+  document.getElementById('bulkUploadInput').addEventListener('change', e=>{
+    if(e.target.files.length) bulkUploadFiles(e.target.files);
+    e.target.value='';
+  });
+  document.getElementById('resetAllPhotosBtn').addEventListener('click', resetAllPhotos);
+  document.getElementById('footerResetPhotosBtn').addEventListener('click', resetAllPhotos);
+
+  // Mobile nav
+  document.getElementById('mobileNavBtn').addEventListener('click', ()=>{
+    document.getElementById('mainNav').classList.toggle('open');
+  });
+  document.querySelectorAll('#mainNav a').forEach(a=> a.addEventListener('click', ()=> document.getElementById('mainNav').classList.remove('open')));
+
+  // Initial renders
+  renderShop('all','');
+  renderPriceTables('');
+  renderAffiliate('all');
+  renderGallery();
+  renderPmFarm();
+  renderPmGallery();
+  renderPmAff();
+  updateCartUI();
+  updatePhotoCounter();
+  updateStorageMeter();
+
+  // Service worker (offline-capable shell)
+  if('serviceWorker' in navigator){
+    const swCode = `self.addEventListener('install',e=>self.skipWaiting());self.addEventListener('fetch',e=>{});`;
+    const blob = new Blob([swCode], {type:'application/javascript'});
+    navigator.serviceWorker.register(URL.createObjectURL(blob)).catch(()=>{});
+  }
+}
+
+// Expose for inline handlers
+window.addToCart = addToCart;
+window.changeQty = changeQty;
+window.saveAffLink = saveAffLink;
+window.resetAffLink = resetAffLink;
+window.resetPhoto = resetPhoto;
+
+</script>
+</body>
+</html>
